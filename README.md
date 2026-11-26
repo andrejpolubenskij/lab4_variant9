@@ -43,4 +43,6 @@ g++ -std=c++17 task2_reverse.cpp -o task2_reverse.exe
 g++ -std=c++17 task3_menu.cpp -o task3_menu.exe
 g++ -std=c++17 task4_scheme.cpp -o task4_scheme.exe
 
+Проверено: все четыре программы компилируются и работают.
+
 Автор: Полубенский Андрей Игоревич
